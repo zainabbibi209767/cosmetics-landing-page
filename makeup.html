@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bold Beauty | Unleash The Color</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Poppins:wght@400;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body, html { height: 100vh; overflow: hidden; font-family: 'Poppins', sans-serif; }
+
+        .glam-wrapper {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* Shokh Background Image with Neon Overlay */
+            background: linear-gradient(135deg, rgba(255, 0, 110, 0.4), rgba(58, 12, 163, 0.6)), 
+                        url('https://images.unsplash.com/photo-1522338223622-02c2e2c1d3fb?q=80&w=2000') no-repeat center center/cover;
+            padding: 20px;
+        }
+
+        .main-card {
+            width: 95%;
+            max-width: 1100px;
+            height: 80vh;
+            background: #000; /* Deep Black for contrast */
+            border-radius: 30px;
+            display: flex;
+            box-shadow: 0 50px 100px rgba(255, 0, 110, 0.3);
+            overflow: hidden;
+            border: 2px solid #ff006e;
+            position: relative;
+        }
+
+        /* Left Side: Bold Content */
+        .info-panel {
+            flex: 1.2;
+            padding: 60px 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            z-index: 2;
+        }
+
+        .shokh-tag {
+            background: #ff006e;
+            color: white;
+            padding: 5px 15px;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 900;
+            width: fit-content;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        h1 {
+            font-family: 'Syncopate', sans-serif;
+            font-size: 4rem;
+            line-height: 0.9;
+            color: white;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        h1 span {
+            color: #ff006e;
+            text-shadow: 0 0 20px rgba(255, 0, 110, 0.8);
+        }
+
+        p {
+            color: #ccc;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+            max-width: 450px;
+        }
+
+        .vibrant-btn {
+            padding: 20px 50px;
+            background: #ff006e;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+            width: fit-content;
+            box-shadow: 0 10px 30px rgba(255, 0, 110, 0.5);
+            border: none;
+        }
+
+        .vibrant-btn:hover {
+            background: #fff;
+            color: #ff006e;
+            transform: scale(1.05) rotate(-2deg);
+        }
+
+        /* Right Side: High-Contrast Image */
+        .visual-panel {
+            flex: 1;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .makeup-pic {
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1935') no-repeat center center/cover;
+            filter: contrast(110%) brightness(90%);
+            transition: 1s ease-in-out;
+        }
+
+        .main-card:hover .makeup-pic {
+            transform: scale(1.15);
+            filter: contrast(120%);
+        }
+
+        /* Neon Glow Line */
+        .neon-line {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: #ff006e;
+            box-shadow: 0 0 20px #ff006e;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glam-wrapper">
+        <div class="main-card">
+            <!-- Left Info Section -->
+            <div class="info-panel">
+                <div class="shokh-tag">Limited Edition</div>
+                <h1>Dare To <br><span>Shine.</span></h1>
+                <p>Break the rules with our most vibrant collection yet. Bold colors, extreme pigment, and 24-hour stay power for the fearless.</p>
+                
+                <a href="#" class="vibrant-btn">Get The Look</a>
+            </div>
+
+            <!-- Right Visual Section -->
+            <div class="visual-panel">
+                <div class="makeup-pic"></div>
+                <div class="neon-line"></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
